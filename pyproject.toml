@@ -16,11 +16,11 @@ maintainers = [
   {name = "Ken Kundert"},
   {email = "quantiphy@nurdletech.com"}
 ]
+license = "MIT"
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
   "Intended Audience :: Science/Research",
-  "License :: OSI Approved :: MIT License",
   "Natural Language :: English",
   "Operating System :: POSIX :: Linux",
   "Programming Language :: Python :: 3",
@@ -48,7 +48,7 @@ repository = "https://github.com/kenkundert/quantiphy_eval"
 changelog = "https://github.com/kenkundert/quantiphy_eval#releases"
 
 [build-system]
-requires = ["flit_core >=2,<4"]
+requires = ["flit_core >=2"]
 build-backend = "flit_core.buildapi"
 
 [tool.pytest.ini_options]
